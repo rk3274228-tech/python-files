@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity</title>
+</head>
+<body>
+    <h1>University Admission Form</h1>
+  <fieldset style="border:2px solid black;">
+            <legend>Personal Information</legend>
+            <label for="name">Name</label>
+            <input type="text" id="text" name="text"><br>
+            <label for="date of birth">Date of Birth</label>
+            <input type="date" id="Date of Birth" name="Date of Birth">
+            <input type="submit"><br>
+            <label for="gender">Gender: </label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+            <label for="email">Email:</label>
+        <input Type="text" id="email" name="email"><br>
+        <label for="Contact number">Contact number</label>
+        <input type="number" id="Contact number" name="Contact number"><br>
+        
+        <label for="Address">Address:</label>
+        <textarea id="Address" name="Address" rows="4" cols="50">Enter your address
+        </textarea>
+        </fieldset>  
+    <fieldset style="border:2px solid black;">
+        <legend>Adademic Details</legend>
+        <label for="hsn">High School name;</label>
+        <input type="text" id="hsn" name="High School name"><br>
+        <label for="yog">Year of Graduation:</label>
+        <input type="text" id="yog" name="Year of Graduation"><br>
+        <label for="GPA">GPA:</label>
+        <input type="number" id="GPA" name="GPa:"><br>
+        <label for="im">Intended Major:</label>
+        <select id="im" name="Intended Major">
+            <option value="Select major">Select Major</option>
+            <option value="Cse">CSE</option>
+            <option value="Ece">Ece</option>
+        </select><br>
+        <label for="fileUpload">Upload Transcript:</label>
+        <input type="file" id="fileUpload" name="myFile" accept=".jpg,.png" multiple required>
+        <input type="submit" value="Upload">
+
+    </fieldset>
+    <fieldset style="border:2px solid black;">
+        <legend>Additional Information</legend>
+        <label for="ea">Extracurricular Activities:</label>
+        <textarea id="ea" name="Extracurricular Activities:" rows="4" cols="40">
+
+        </textarea><br>
+        <label for="sco">Do you need scholarship?</label>
+        <input type="checkbox" id="sco" name="yes"><br>
+        <label for="sco">Yes</label>
+        <input type="checkbox" id="sco" name="yes"><br>
+        <label for="terms">Agree to terms</label>
+        <input type="checkbox" id="terms" name="">
+    </fieldset>
+    <input type="submit" value="submit Application">
+</body>
+</html>

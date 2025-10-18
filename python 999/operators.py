@@ -1,0 +1,7 @@
+print(5+9)
+print(49-15)
+print(4*5)
+print(18/5)
+print(18//5)
+print(18%5)
+print(2**5)

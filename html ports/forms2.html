@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Radio Buttons</h2>
+    <form >
+        <p>Select your gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+    </form>
+
+    <h2>Checkboxes</h2>
+    <form >
+        <p>Select your hobbies:</p>
+        <input type="checkbox" id="reading" name="hobby" value="Reading">
+        <label for="reading">Reading</label><br>
+        <input type="checkbox" id="traveling" name="hobby" value="Traveling">
+        <label for="traveling">Traveling</label><br>
+        <input type="checkbox" id="music" name="hobby" value="Music">
+        <label for="music">Music</label><br>
+        </form>
+
+        <h2>Dropdownlist</h2>
+        <form >
+            <label for="cars">Choose a car:</label>
+            <select name=" car" id="cars">
+                <option value="volvo">Volvo</option>
+                <option value="bmw">BMW</option>
+            </select>
+        </form>
+        <br>
+        <form action=""method="post">
+            <label for="fileUpload">Upload file:</label>
+            <input type="file" id="fileUpload" name="myFile" accept=".jpg, .png" multiple required>
+            <input type="submit" value="Upload">
+            
+        </form>
+
+        <form action="abc.php">
+            <label for="abc.php">Birthday:</label>
+            <input type="date" id="Birthday" name="Birthday">
+            <input type="submit">
+        </form>
+</body>
+</html>
